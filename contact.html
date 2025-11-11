@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wanderly • Contact</title>
+
+  <!-- Site styles + theme -->
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="theme.js" defer></script>
+
+  <!-- Leaflet (Map) CDN -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+    defer
+  ></script>
+
+  <!-- Your map logic -->
+  <script src="map.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Wanderly</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+  </header>
+
+  <main>
+    <section class="page-hero slim">
+      <h1>Contact</h1>
+      <p>Tell us about your dream trip—let’s make it real.</p>
+    </section>
+
+    <section class="section contact-grid">
+      <form class="contact-form" action="#" method="post">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required/>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required/>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Trip planning, collab, etc." required/>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Share details, dates, budget..." required></textarea>
+        </div>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+
+      <aside class="contact-aside">
+        <!-- Map container -->
+        <div id="map" aria-label="Office map with markers"></div>
+
+        <div class="info">
+          <h3>We’re based remote</h3>
+          <p>Available worldwide, timezone-friendly.</p>
+          <p><strong>Email:</strong> hello@wanderly.travel</p>
+          <p><strong>Social:</strong> @wanderly_travel</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Map © <a href="https://www.openstreetmap.org/copyright"
+      target="_blank" rel="noopener">OpenStreetMap</a> contributors • Tiles ©
+      <a href="https://carto.com/" target="_blank" rel="noopener">CARTO</a><br/>
+      Photos via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> • © 2025 Wanderly
+    </p>
+  </footer>
+</body>
+</html>
